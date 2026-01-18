@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BoardGamesHub.Api/BoardGamesHub.Api.csproj" />
+  <Project Path="BoardGamesHub.Application/BoardGamesHub.Application.csproj" />
+  <Project Path="BoardGamesHub.Domain/BoardGamesHub.Domain.csproj" />
+  <Project Path="BoardGamesHub.Infrastructure/BoardGamesHub.Infrastructure.csproj" />
+</Solution>
