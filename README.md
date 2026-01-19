@@ -4,11 +4,51 @@ Aplicación web para gestionar colecciones de juegos de mesa, registrar partidas
 
 Este proyecto forma parte de mi portfolio como desarrollador, siguiendo principios de Clean Architecture, SOLID, buenas prácticas de ingeniería y metodología Agile (Scrum).
 
-## Estructura del repositorio
+- **Backend**: .NET 8 + Clean Architecture  
+- **Frontend**: React + Vite + TypeScript + SWC  
 
-/docs → Documentación del proyecto
-/backend → API y lógica de negocio en .NET
-/frontend → Aplicación web en React + TypeScript
+Este README documenta el estado del proyecto al finalizar **Sprint 1**.
 
-## Estado del proyecto
-Sprint 1 — Fundación del proyecto.
+---
+
+# 📁 Estructura del repositorio
+
+/backend
+/frontend
+/docs
+README.md
+
+---
+
+# 🟦 Backend (.NET 8)
+
+## ✔ Tecnologías utilizadas
+- .NET 8
+- ASP.NET Core Web API
+- Clean Architecture (Domain, Application, Infrastructure, Api)
+- Nullable enabled
+- Análisis de código .NET activado
+- Certificado SSL de desarrollo habilitado
+
+## ✔ Estructura del backend
+
+backend/
+BoardGamesHub.slnx
+BoardGamesHub.Api/
+BoardGamesHub.Application/
+BoardGamesHub.Domain/
+BoardGamesHub.Infrastructure/
+Directory.Build.props
+
+## ✔ Requisitos
+- SDK .NET 8 instalado
+
+## ▶ Ejecutar el backend
+
+Desde la carpeta `/backend`:
+
+```bash
+dotnet build
+dotnet run --project BoardGamesHub.Api
+
+La API se ejecutará en HTTPS usando el certificado de desarrollo.
