@@ -7,6 +7,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.1.0" />
+    <PackageReference Include="MediatR.Extensions.Microsoft.DependencyInjection" Version="11.1.0" />
     <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.1" />
   </ItemGroup>
 
@@ -14,6 +16,10 @@
     <ProjectReference Include="..\BoardGamesHub.Application\BoardGamesHub.Application.csproj" />
     <ProjectReference Include="..\BoardGamesHub.Domain\BoardGamesHub.Domain.csproj" />
     <ProjectReference Include="..\BoardGamesHub.Infrastructure\BoardGamesHub.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Middlewares\" />
   </ItemGroup>
 
 </Project>

@@ -1,8 +1,16 @@
+using BoardGamesHub.Application.UseCases.Games;
+using BoardGamesHub.Domain.Repositories;
+using BoardGamesHub.Infrastructure.Repositories;
+using MediatR;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 
 builder.Services.AddControllers();
+builder.Services.AddScoped<IGameRepository, MockGameRepository>();
+builder.Services.AddMediatR(typeof(GetGamesQueryHandler).Assembly);
+
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 

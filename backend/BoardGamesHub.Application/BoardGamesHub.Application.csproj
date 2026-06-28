@@ -10,4 +10,16 @@
     <ProjectReference Include="..\BoardGamesHub.Domain\BoardGamesHub.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="14.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Interfaces\" />
+    <Folder Include="DTOs\" />
+    <Folder Include="Common\" />
+    <Folder Include="Behaviors\" />
+    <Folder Include="Exceptions\" />
+  </ItemGroup>
+
 </Project>
