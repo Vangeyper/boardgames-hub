@@ -4,7 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace BoardGamesHub.Application.UseCases.Games
+namespace BoardGamesHub.Application.UseCases.Games.Queries
 {
   public class GetGamesQueryHandler : IRequestHandler<GetGamesQuery, IEnumerable<Game>>
   {
