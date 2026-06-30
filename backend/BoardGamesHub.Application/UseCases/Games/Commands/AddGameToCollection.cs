@@ -4,7 +4,7 @@ using System.Text;
 
 namespace BoardGamesHub.Application.UseCases.Games.Commands
 {
-    public class AddGameToCollection
+    public class AddGameCommand
     {
         // Implementación en Sprint 2
     }

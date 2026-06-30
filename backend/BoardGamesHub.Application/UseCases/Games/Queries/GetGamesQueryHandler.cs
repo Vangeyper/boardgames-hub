@@ -1,5 +1,6 @@
 using BoardGamesHub.Domain.Entities;
 using BoardGamesHub.Domain.Repositories;
+using MediatR;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -17,7 +18,7 @@ namespace BoardGamesHub.Application.UseCases.Games.Queries
 
     public async Task<IEnumerable<Game>> Handle(GetGamesQuery request, CancellationToken cancellationToken)
     {
-      return await _repository.GetAllAsync();
+      return await _repository.GetAllAsync().ConfigureAwait(false);
     }
   }
 

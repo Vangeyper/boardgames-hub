@@ -1,8 +1,11 @@
-﻿using System;
+using System;
 
-public class Class1
+namespace BoardGamesHub.Application.DTOs.Games
 {
-	public Class1()
-	{
-	}
+  public class Class1GD
+  {
+    public Class1GD()
+    {
+    }
+  }
 }

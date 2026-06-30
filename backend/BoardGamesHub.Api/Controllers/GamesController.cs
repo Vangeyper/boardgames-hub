@@ -1,4 +1,4 @@
-using BoardGamesHub.Application.UseCases.Games;
+using BoardGamesHub.Application.UseCases.Games.Queries;
 using Microsoft.AspNetCore.Mvc;
 using MediatR;
 
